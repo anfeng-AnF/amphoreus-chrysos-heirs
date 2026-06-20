@@ -1,6 +1,6 @@
-﻿# 翁法罗斯黄金裔角色扮演 Skill 集合
+﻿# 翁法罗斯Chrysos Heirs（黄金裔）角色扮演 Skill 集合
 
-本仓库用于集中维护翁法罗斯黄金裔角色扮演 Skill，便于批量校准、群聊测试和后续统一发布。
+本仓库用于集中维护翁法罗斯Chrysos Heirs（黄金裔）角色扮演 Skill，便于批量校准、群聊测试和后续统一发布。
 
 ## 内容
 
@@ -39,8 +39,9 @@ git submodule update --remote castorice.skill
 
 ## 维护约定
 
-- 本仓库直接维护除遐蝶外的 11 个黄金裔 Skill。
+- 本仓库直接维护除遐蝶外的 11 个Chrysos Heirs（黄金裔） Skill。
 - 遐蝶只作为独立 submodule、完成范例、世界观基准、剧情资料库和群聊参照。
 - 若需要维护遐蝶本体，请在遐蝶独立仓库中处理，再更新本仓库中的 submodule 指针。
 - 统一世界观、证据等级、冲突记录和时间线边界应在各角色目录内保持一致。
 - 群聊模拟记录与工具位于：`C:\Users\Bronya\.openclaw\work\amphoreus-golden-heirs\groupchat_io`。
+
