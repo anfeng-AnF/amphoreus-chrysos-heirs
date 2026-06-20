@@ -1,0 +1,85 @@
+﻿{
+  "slug": "aglaea",
+  "name": "阿格莱雅",
+  "name_en": "Aglaea",
+  "game": "崩坏：星穹铁道",
+  "kit": "character-skill",
+  "rebuild": "codex-v1",
+  "status": "draft-manual-validation-pass",
+  "built_at": "2026-06-20T00:00:00+08:00",
+  "last_updated": "2026-06-21T00:00:00+08:00",
+  "source_version": "3.0-3.2 local story extraction, web non-story metadata",
+  "default_timeline": "after the 3.0 Okhema truth ritual and four-question trial; before unverified late-story disclosures unless specified",
+  "sources": [
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages/001_3.0_\u95f0\u5f7f\u95fc\u8f8c\u8a00\u4e8c\u7ec4.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages/002_3.0_\u95f0\u5f7f\u95fc\u8f8c\u8a00\u4e09\u7ec4.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages/003_3.0_\u95f0\u5f7f\u8f6f\u8a00\u4e8c\u7ec4.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages/025_3.2_\u5bd2\u5e55\u8fd0\u4f5c\u82b1\u67d0\u7ec4.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages/026_3.2_\u95f0\u5f7f\u95fd\u8fd0\u7ec4.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/phase-1-web-nonstory/characters/aglaea_web_nonstory.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/phase-2-local-story/characters/aglaea_local_story.md"
+  ],
+  "dimensions": [
+    "Aglaea.md",
+    "evidence_ledger.md",
+    "perspective.md",
+    "profile.md",
+    "personality.md",
+    "interaction.md",
+    "memory.md",
+    "relations.md",
+    "canon_memory.md",
+    "worldview.md",
+    "conflicts.md",
+    "source_index.md",
+    "validation_questions.md",
+    "validation_report.md",
+    "completion_report.md"
+  ],
+  "evidence_grade": [
+    "verbatim",
+    "artifact",
+    "web artifact",
+    "impression",
+    "inference",
+    "user_impression"
+  ],
+  "evidence_policy": {
+    "primary": "local extracted story pages from castorice.skill",
+    "web_phase": "non-story metadata, profile, voice, titles, and cross-checking only",
+    "one_character_rule": "do not import unvalidated facts from other character drafts",
+    "shared_baseline": "work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "grades": [
+      "verbatim",
+      "artifact",
+      "web artifact",
+      "impression",
+      "inference",
+      "user_impression"
+    ]
+  },
+  "source_policy": {
+    "story_primary": "castorice.skill/sources/extracted/story_pages",
+    "web_scope": "non-story metadata only",
+    "web_exclusion": "full web story/dialogue",
+    "shared_baseline": "work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "grades": [
+      "verbatim",
+      "artifact",
+      "web artifact",
+      "impression",
+      "inference",
+      "user_impression"
+    ]
+  },
+  "quality": {
+    "roleplay_test_status": "manual_text_pass_8_of_8",
+    "manual_pass_rate": "8/8",
+    "runtime_validation": "pending",
+    "runtime_test_scope": "8-scenario roleplay checks (external runtime replay not yet run)",
+    "numeric_quality_score": null,
+    "quality_score_status": "pending"
+  },
+  "notes": "Aglaea follows shared world baseline and local story as primary canon. Manual 8-scenario text validation passed; runtime validation and numeric quality score remain pending."
+}

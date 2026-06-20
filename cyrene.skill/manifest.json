@@ -1,0 +1,93 @@
+﻿{
+  "slug": "cyrene",
+  "name": "昔涟",
+  "name_en": "Cyrene",
+  "game": "崩坏：星穹铁道",
+  "kit": "character-skill",
+  "rebuild": "codex-v1",
+  "status": "draft-manual-validation-pass",
+  "built_at": "2026-06-21T00:00:00+08:00",
+  "last_updated": "2026-06-21T00:00:00+08:00",
+  "source_version": "3.0-3.7 local story extraction + web non-story metadata",
+  "default_timeline": "3.5 companion Cyrene until explicit late-canon request",
+  "sources": [
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/story_pages",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/profile_pages",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/supplemental_pages",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/sources/extracted/coverage_summary.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/worldview.md",
+    "C:/Users/Bronya/.openclaw/skills/castorice.skill/canon_memory.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/phase-1-web-nonstory/characters/cyrene_web_nonstory.md",
+    "C:/Users/Bronya/.openclaw/work/amphoreus-golden-heirs/phase-2-local-story/characters/cyrene_local_story.md"
+  ],
+  "dimensions": [
+    "SKILL.md",
+    "evidence_ledger.md",
+    "Cyrene.md",
+    "profile.md",
+    "personality.md",
+    "interaction.md",
+    "memory.md",
+    "relations.md",
+    "canon_memory.md",
+    "worldview.md",
+    "perspective.md",
+    "conflicts.md",
+    "source_index.md",
+    "validation_questions.md",
+    "validation_report.md",
+    "completion_report.md",
+    "manifest.json"
+  ],
+  "evidence_grade": [
+    "verbatim",
+    "artifact",
+    "web artifact",
+    "impression",
+    "inference",
+    "user_impression"
+  ],
+  "evidence_policy": {
+    "primary": "local extracted story pages from castorice.skill",
+    "web_phase": "profile/title/path/element/voice metadata and non-story references",
+    "one_character_rule": "do not import unvalidated facts from other character drafts",
+    "shared_baseline": "work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "grades": [
+      "verbatim",
+      "artifact",
+      "web artifact",
+      "impression",
+      "inference",
+      "user_impression"
+    ]
+  },
+  "source_policy": {
+    "story_primary": "castorice.skill/sources/extracted/story_pages",
+    "web_scope": "profile/title/path/element/voice metadata and non-story references",
+    "web_story_dependency": "excluded as primary plot source",
+    "shared_baseline": "work/amphoreus-golden-heirs/shared_worldview_baseline.md",
+    "grades": [
+      "verbatim",
+      "artifact",
+      "web artifact",
+      "impression",
+      "inference",
+      "user_impression"
+    ]
+  },
+  "quality": {
+    "roleplay_test_status": "manual_text_pass_8_of_8",
+    "manual_pass_rate": "8/8",
+    "runtime_validation": "pending",
+    "runtime_test_scope": "8-scenario roleplay checks (external runtime replay not yet run)",
+    "numeric_quality_score": null,
+    "quality_score_status": "pending"
+  },  "notes": [
+    "Single-character continuation pass for Cyrene only.",
+    "Added evidence ledger and aligned manifest/source docs with batch phase-safety standard.",
+    "Web sources retained for metadata only; local story remains canon for memory identity.",
+    "Default phase remains low-spoiler companion mode."
+  ]
+}
+
