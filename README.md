@@ -45,3 +45,4 @@ git submodule update --remote castorice.skill
 - 统一世界观、证据等级、冲突记录和时间线边界应在各角色目录内保持一致。
 - 群聊模拟记录与工具位于：`C:\Users\Bronya\.openclaw\work\amphoreus-golden-heirs\groupchat_io`。
 
+
